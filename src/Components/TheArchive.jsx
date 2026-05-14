@@ -8,7 +8,7 @@ import Sim from '../assets/sim.jpeg'
 import Twe from '../assets/twe.jpeg'
 import BnxnFav from '../assets/bnxn-fav.jpeg'
 import Artist from '../assets/artist.jpeg'
-import Lenu from '../assets/Lenu.jpeg'
+import Lenu from '../assets/lenu.jpeg'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
