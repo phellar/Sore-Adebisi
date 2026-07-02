@@ -85,8 +85,8 @@ const Hero = () => {
             </p>
 
             <div className="pry-btn">
-              <div className="icon-box"><ArrowRight /></div>
               <a href="#archive" className='hero-link'>See my Archive</a>
+              <div className="icon-box"><ArrowRight /></div>
             </div>
           </div>
 
