@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import "./Contact.css";
-import SoreSide from "../assets/Group 5.png";
+import SoreSide from "../assets/sore-backview.png";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 

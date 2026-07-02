@@ -31,10 +31,10 @@ const Header = () => {
 
       <div className={`overlay ${menuOpen ? "active" : ""}`}>
         <ul className="menu">
-          <li><a href="#about" onClick={closeMenu}>About Sore</a></li>
-          <li><a href="#contact" onClick={closeMenu}>Book Sore</a></li>
-          <li><a href="#archive" onClick={closeMenu}>The Archive</a></li>
-          <li><a href="#hero" onClick={closeMenu}>Shop</a></li>
+          <li><a href="#about" onClick={closeMenu}>About Me</a></li>
+          <li><a href="#archive" onClick={closeMenu}>My Archive</a></li>
+          <li><a href="#contact" onClick={closeMenu}>My Collections</a></li>
+          <li><a href="#hero" onClick={closeMenu}>Contact</a></li>
         <div className="socials">
           <a href="https://www.instagram.com/sore.adebisi/" target="_blank" rel="noopener noreferrer">  
             <Instagram />
@@ -45,9 +45,9 @@ const Header = () => {
           <a href="https://www.facebook.com/sore.adebisi" target="_blank" rel="noopener noreferrer">
             <Facebook />
           </a>
-          <a href="https://www.twitch.tv/" target="_blank" rel="noopener noreferrer">
+          {/* <a href="https://www.twitch.tv/" target="_blank" rel="noopener noreferrer">
             <Twitch />
-          </a>
+          </a> */}
         </div>
         </ul>
       </div>

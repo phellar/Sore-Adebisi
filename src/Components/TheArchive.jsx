@@ -9,6 +9,7 @@ import Twe from '../assets/twe.jpeg'
 import BnxnFav from '../assets/bnxn-fav.jpeg'
 import Artist from '../assets/artist.jpeg'
 import Lenu from '../assets/lenu.jpeg'
+import Rema from '../assets/Rema.JPG'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
@@ -116,7 +117,7 @@ const TheArchive = () => {
 
             <div className="first-archive">
               <img src={Artist} alt="Artist" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
-              <img src={Lenu} alt="Lenu" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+              <img src={Rema} alt="rema" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
             </div>
           </div>
 

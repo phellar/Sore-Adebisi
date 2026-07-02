@@ -53,7 +53,7 @@ const Aboout = () => {
             />
             <div className="about-content" ref={textRef}>
               <h1>
-                Painting the <br /> Sound of a <br /> Generation
+                Painting the <br/> Sound of a <br/>  Generation
               </h1>
               <p>
                 From iconic cover art to immerse digital worlds, Sore Adebisi

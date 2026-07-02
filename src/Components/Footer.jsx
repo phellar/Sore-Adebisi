@@ -7,7 +7,7 @@ const Footer = () => {
 
   return (
         <footer className='footer'> 
-            <p>   ©    {CurrentYear}  Sore Adebisi  |  Built by <a href=''>The Only Phellar</a> </p>
+            <p>   ©    {CurrentYear}  Sore Adebisi  |  All rights Reserved </p>
         </footer>
   )
 }
