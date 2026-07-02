@@ -9,7 +9,7 @@ import Twe from '../assets/twe.jpeg'
 import BnxnFav from '../assets/bnxn-fav.jpeg'
 import Artist from '../assets/artist.jpeg'
 import Lenu from '../assets/lenu.jpeg'
-import Rema from '../assets/Rema.JPG'
+import Rema from '../assets/rema.JPG'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
