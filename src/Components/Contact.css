@@ -109,3 +109,31 @@ textarea{
    width: 100%;
     }
 }
+@media (width:428px){
+    
+    .contact-section{
+        width: 100%;
+    }
+    .form{
+    width: 500px;
+}
+
+.heading{
+    width: 600px;
+    }
+.heading h1{
+    font-size: 80px;
+    }
+
+     .contact{
+    flex-direction: column;
+    width: 500px;
+    }
+    
+    .sore-contact{
+    margin-top: 40px;
+    width: 500px;
+    height: auto;
+    }
+}
+

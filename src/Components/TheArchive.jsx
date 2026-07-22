@@ -10,6 +10,8 @@ import BnxnFav from '../assets/bnxn-fav.jpeg'
 import Artist from '../assets/artist.jpeg'
 import Lenu from '../assets/lenu.jpeg'
 import Rema from '../assets/rema.JPG'
+import Taves from '../assets/taves.png'
+import Captain from '../assets/captain.png'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
@@ -22,7 +24,7 @@ const TheArchive = () => {
   useEffect(() => {
     const ctx = gsap.context(() => {
       
-      // Reveal text
+      // Text Reveal 
       gsap.from(".archive-content h1, .archive-content p", {
         scrollTrigger: {
           trigger: ".archive-content",
@@ -35,7 +37,7 @@ const TheArchive = () => {
         ease: "power3.out"
       });
 
-      // Watermark movement (Vertical since it's rotated -90deg)
+      // Watermark movement 
       gsap.to(watermarkRef.current, {
         scrollTrigger: {
           trigger: archiveRef.current,
@@ -106,18 +108,23 @@ const TheArchive = () => {
             <p>My archive of Ideas, Collaboration and Storytelling through visuals.</p>
             
             <div className="first-archive">
-              <img src={Bnxn} alt="Bnxn" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
-              <img src={Sim} alt="Sim" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+            <img src={SincerlyBenson} alt="SincerlyBenson" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+            <img src={Captain} alt="rema" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
             </div>
 
             <div className="first-archive">
               <img src={Twe} alt="Twe" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
-              <img src={BnxnFav} alt="BnxnFav" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+              <img src={Artist} alt="Artist" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
             </div>
 
             <div className="first-archive">
-              <img src={Artist} alt="Artist" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
-              <img src={Rema} alt="rema" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+              <img src={Sim} alt="Artist" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+              <img src={Taves} alt="BnxnFav" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+            </div>
+            
+            <div className="first-archive">
+              <img src={Rema} alt="Artist" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+              <img src={Rema} alt="BnxnFav" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
             </div>
           </div>
 
@@ -126,7 +133,8 @@ const TheArchive = () => {
           <div className="archive-second-image">
             <img src={Asake} alt="Asake" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
             <img src={SuperEagle} alt="SuperEagle" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
-            <img src={SincerlyBenson} alt="SincerlyBenson" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+            <img src={Bnxn} alt="Bnxn" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
+            <img src={BnxnFav} alt="Bnxn" onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} />
           </div>
         </div>
       </div>

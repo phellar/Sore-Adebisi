@@ -93,3 +93,54 @@
     display: none;
 }
 }
+
+@media (max-width: 450px){
+    .archive-content h1{
+    font-size: 60px;
+    line-height: 1.0;
+    }
+    .archive-content p{
+        font-size: 18px;
+        width: 350px;
+        margin-bottom: 20px;
+    }
+    .archive-box{
+    flex-direction: column;
+    }
+
+.archive-second-image img{
+    width: 350px;
+    height: auto;
+    display: block;
+    border: 1px solid white;
+   
+}
+
+.first-archive{
+  flex-direction: column;
+}
+.watermark{
+    display: none;
+}
+}
+
+
+@media (width: 428px){
+
+.first-archive img{
+    width: 500px;
+    height: auto;
+}
+ .archive-content h1{
+    padding-top: 40px;
+    font-size: 80px;
+    line-height: 1.0;
+    }
+    .archive-second-image img{
+    width: 500px;
+    height: auto;
+    display: block;
+    border: 1px solid white;
+    }
+
+}

@@ -101,3 +101,13 @@
     text-align: center;
     }
 }
+
+@media (width: 428px){
+    .hero-box img{
+        width: 500px;
+        
+    }
+    .content h1{
+    font-size: 95px;
+    }
+}
